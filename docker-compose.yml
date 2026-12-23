@@ -1,0 +1,34 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: dellivery
+    ports:
+      - "5433:5432"
+    volumes:
+      - dellivery_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+asyncpg://postgres:postgres@postgres:5432/dellivery
+      TMS_SANDBOX_BASE_URL: ${TMS_SANDBOX_BASE_URL:-https://d2fx6o52qv8n2b.cloudfront.net}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      EVAL_HOOKS_ENABLED: ${EVAL_HOOKS_ENABLED:-true}
+      PORT: 8001
+    ports:
+      - "8001:8001"
+
+volumes:
+  dellivery_pgdata:

@@ -1,0 +1,26 @@
+[
+  {
+    "brand_id": "dellivery",
+    "tone": "warm and concise, like a helpful courier support agent - the default when a shipment's brand has no specific config",
+    "allowed_actions": ["reschedule", "correct_address", "landmark", "switch_prepaid"],
+    "languages": ["en", "hi", "hinglish", "ta"]
+  },
+  {
+    "brand_id": "boat",
+    "tone": "energetic and casual, like a youth-skewing electronics brand - short sentences, friendly, no corporate language",
+    "allowed_actions": ["reschedule", "correct_address", "landmark", "switch_prepaid"],
+    "languages": ["en", "hi", "hinglish", "ta"]
+  },
+  {
+    "brand_id": "lenskart lite",
+    "tone": "polite and precise, like an eyewear brand that cares about getting delivery details exactly right",
+    "allowed_actions": ["reschedule", "correct_address", "landmark"],
+    "languages": ["en", "hi", "hinglish"]
+  },
+  {
+    "brand_id": "wakefit",
+    "tone": "calm and reassuring, like a home/furniture brand where deliveries are bulky and re-scheduling matters most",
+    "allowed_actions": ["reschedule", "correct_address", "landmark"],
+    "languages": ["en", "hi", "hinglish", "ta"]
+  }
+]

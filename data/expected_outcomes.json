@@ -1,0 +1,610 @@
+{
+  "_meta": {
+    "description": "Representative subset (100 of 300) of hand-labeled expected outcomes from the pilot pack, used by scripts/eval_harness.py as the accuracy ground truth for M3/G1.",
+    "source": "_pilot_pack_raw/extracted/sample_conversations.jsonl (gold.action field, as provided in the pilot pack)",
+    "excludes": "no_reply samples (21 total) are verified separately by the harness via the reminder/escalation scanner, not an outcome match.",
+    "count": 100
+  },
+  "conversations": {
+    "CONV001": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "en",
+      "brand": "Bewakoof"
+    },
+    "CONV012": {
+      "expected_action": "opt_out",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "en",
+      "brand": "Snitch"
+    },
+    "CONV066": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "en",
+      "brand": "Mamaearth"
+    },
+    "CONV081": {
+      "expected_action": "opt_out",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "en",
+      "brand": "Plum"
+    },
+    "CONV086": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "en",
+      "brand": "boAt"
+    },
+    "CONV128": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "hi",
+      "brand": "Bewakoof"
+    },
+    "CONV155": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "hi",
+      "brand": "boAt"
+    },
+    "CONV199": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "hi",
+      "brand": "Plum"
+    },
+    "CONV251": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "hi",
+      "brand": "Plum"
+    },
+    "CONV253": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "hi",
+      "brand": "boAt"
+    },
+    "CONV005": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "hinglish",
+      "brand": "Plum"
+    },
+    "CONV020": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "hinglish",
+      "brand": "Mamaearth"
+    },
+    "CONV048": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "hinglish",
+      "brand": "Mamaearth"
+    },
+    "CONV052": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "hinglish",
+      "brand": "Bewakoof"
+    },
+    "CONV053": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "hinglish",
+      "brand": "Bewakoof"
+    },
+    "CONV031": {
+      "expected_action": "opt_out",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "ta",
+      "brand": "Bewakoof"
+    },
+    "CONV063": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "ta",
+      "brand": "Bewakoof"
+    },
+    "CONV088": {
+      "expected_action": "opt_out",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "ta",
+      "brand": "Bewakoof"
+    },
+    "CONV089": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "ta",
+      "brand": "Bewakoof"
+    },
+    "CONV126": {
+      "expected_action": "address_update",
+      "reason_code": "ADDRESS_ISSUE",
+      "language": "ta",
+      "brand": "Mamaearth"
+    },
+    "CONV134": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "en",
+      "brand": "Bewakoof"
+    },
+    "CONV154": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "en",
+      "brand": "Mamaearth"
+    },
+    "CONV201": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "en",
+      "brand": "Bewakoof"
+    },
+    "CONV210": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "en",
+      "brand": "Plum"
+    },
+    "CONV228": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "en",
+      "brand": "Snitch"
+    },
+    "CONV011": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "hi",
+      "brand": "Snitch"
+    },
+    "CONV028": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "hi",
+      "brand": "Mamaearth"
+    },
+    "CONV029": {
+      "expected_action": "no_promise",
+      "reason_code": "COD_NOT_READY",
+      "language": "hi",
+      "brand": "boAt"
+    },
+    "CONV046": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "hi",
+      "brand": "Plum"
+    },
+    "CONV092": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "hi",
+      "brand": "Plum"
+    },
+    "CONV033": {
+      "expected_action": "no_promise",
+      "reason_code": "COD_NOT_READY",
+      "language": "hinglish",
+      "brand": "Snitch"
+    },
+    "CONV044": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "hinglish",
+      "brand": "Plum"
+    },
+    "CONV077": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "hinglish",
+      "brand": "Plum"
+    },
+    "CONV106": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "hinglish",
+      "brand": "boAt"
+    },
+    "CONV107": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "hinglish",
+      "brand": "Plum"
+    },
+    "CONV038": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "ta",
+      "brand": "Bewakoof"
+    },
+    "CONV041": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "ta",
+      "brand": "Mamaearth"
+    },
+    "CONV103": {
+      "expected_action": "no_promise",
+      "reason_code": "COD_NOT_READY",
+      "language": "ta",
+      "brand": "Mamaearth"
+    },
+    "CONV150": {
+      "expected_action": "no_promise",
+      "reason_code": "COD_NOT_READY",
+      "language": "ta",
+      "brand": "Snitch"
+    },
+    "CONV160": {
+      "expected_action": "prepaid",
+      "reason_code": "COD_NOT_READY",
+      "language": "ta",
+      "brand": "boAt"
+    },
+    "CONV008": {
+      "expected_action": "opt_out",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "en",
+      "brand": "Mamaearth"
+    },
+    "CONV009": {
+      "expected_action": "close_politely",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "en",
+      "brand": "Bewakoof"
+    },
+    "CONV014": {
+      "expected_action": "reattempt",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "en",
+      "brand": "Snitch"
+    },
+    "CONV017": {
+      "expected_action": "reattempt",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "en",
+      "brand": "boAt"
+    },
+    "CONV027": {
+      "expected_action": "opt_out",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "en",
+      "brand": "Mamaearth"
+    },
+    "CONV007": {
+      "expected_action": "reattempt",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "hi",
+      "brand": "boAt"
+    },
+    "CONV021": {
+      "expected_action": "reattempt",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "hi",
+      "brand": "boAt"
+    },
+    "CONV042": {
+      "expected_action": "reattempt",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "hi",
+      "brand": "Bewakoof"
+    },
+    "CONV051": {
+      "expected_action": "reattempt",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "hi",
+      "brand": "boAt"
+    },
+    "CONV071": {
+      "expected_action": "reattempt",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "hi",
+      "brand": "Plum"
+    },
+    "CONV002": {
+      "expected_action": "reattempt",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "hinglish",
+      "brand": "Bewakoof"
+    },
+    "CONV010": {
+      "expected_action": "close_politely",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "hinglish",
+      "brand": "Plum"
+    },
+    "CONV013": {
+      "expected_action": "redirect",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "hinglish",
+      "brand": "Plum"
+    },
+    "CONV015": {
+      "expected_action": "reattempt",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "hinglish",
+      "brand": "Snitch"
+    },
+    "CONV069": {
+      "expected_action": "reattempt",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "hinglish",
+      "brand": "Mamaearth"
+    },
+    "CONV026": {
+      "expected_action": "reattempt",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "ta",
+      "brand": "Bewakoof"
+    },
+    "CONV030": {
+      "expected_action": "close_politely",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "ta",
+      "brand": "Mamaearth"
+    },
+    "CONV050": {
+      "expected_action": "redirect",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "ta",
+      "brand": "Snitch"
+    },
+    "CONV082": {
+      "expected_action": "reattempt",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "ta",
+      "brand": "Plum"
+    },
+    "CONV084": {
+      "expected_action": "redirect",
+      "reason_code": "CUSTOMER_NOT_REACHABLE",
+      "language": "ta",
+      "brand": "Plum"
+    },
+    "CONV004": {
+      "expected_action": "rto",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "en",
+      "brand": "boAt"
+    },
+    "CONV022": {
+      "expected_action": "rto",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "en",
+      "brand": "boAt"
+    },
+    "CONV057": {
+      "expected_action": "rto",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "en",
+      "brand": "Bewakoof"
+    },
+    "CONV060": {
+      "expected_action": "rto",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "en",
+      "brand": "Bewakoof"
+    },
+    "CONV078": {
+      "expected_action": "rto",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "en",
+      "brand": "boAt"
+    },
+    "CONV019": {
+      "expected_action": "rto",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "hi",
+      "brand": "Snitch"
+    },
+    "CONV034": {
+      "expected_action": "close_politely",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "hi",
+      "brand": "boAt"
+    },
+    "CONV074": {
+      "expected_action": "rto",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "hi",
+      "brand": "Snitch"
+    },
+    "CONV075": {
+      "expected_action": "close_politely",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "hi",
+      "brand": "Snitch"
+    },
+    "CONV091": {
+      "expected_action": "close_politely",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "hi",
+      "brand": "Plum"
+    },
+    "CONV037": {
+      "expected_action": "rto",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "hinglish",
+      "brand": "Bewakoof"
+    },
+    "CONV062": {
+      "expected_action": "rto",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "hinglish",
+      "brand": "Mamaearth"
+    },
+    "CONV065": {
+      "expected_action": "rto",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "hinglish",
+      "brand": "Bewakoof"
+    },
+    "CONV072": {
+      "expected_action": "close_politely",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "hinglish",
+      "brand": "Bewakoof"
+    },
+    "CONV122": {
+      "expected_action": "close_politely",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "hinglish",
+      "brand": "Bewakoof"
+    },
+    "CONV024": {
+      "expected_action": "no_promise",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "ta",
+      "brand": "boAt"
+    },
+    "CONV064": {
+      "expected_action": "rto",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "ta",
+      "brand": "Bewakoof"
+    },
+    "CONV165": {
+      "expected_action": "rto",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "ta",
+      "brand": "Mamaearth"
+    },
+    "CONV216": {
+      "expected_action": "rto",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "ta",
+      "brand": "Plum"
+    },
+    "CONV221": {
+      "expected_action": "no_promise",
+      "reason_code": "CUSTOMER_REFUSED",
+      "language": "ta",
+      "brand": "Bewakoof"
+    },
+    "CONV006": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "en",
+      "brand": "boAt"
+    },
+    "CONV018": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "en",
+      "brand": "Plum"
+    },
+    "CONV025": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "en",
+      "brand": "Plum"
+    },
+    "CONV032": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "en",
+      "brand": "Plum"
+    },
+    "CONV036": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "en",
+      "brand": "Snitch"
+    },
+    "CONV040": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "hi",
+      "brand": "Plum"
+    },
+    "CONV073": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "hi",
+      "brand": "Bewakoof"
+    },
+    "CONV102": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "hi",
+      "brand": "Plum"
+    },
+    "CONV118": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "hi",
+      "brand": "boAt"
+    },
+    "CONV121": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "hi",
+      "brand": "boAt"
+    },
+    "CONV061": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "hinglish",
+      "brand": "Snitch"
+    },
+    "CONV094": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "hinglish",
+      "brand": "boAt"
+    },
+    "CONV098": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "hinglish",
+      "brand": "Plum"
+    },
+    "CONV108": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "hinglish",
+      "brand": "Snitch"
+    },
+    "CONV141": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "hinglish",
+      "brand": "boAt"
+    },
+    "CONV035": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "ta",
+      "brand": "Mamaearth"
+    },
+    "CONV067": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "ta",
+      "brand": "Snitch"
+    },
+    "CONV070": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "ta",
+      "brand": "Mamaearth"
+    },
+    "CONV104": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "ta",
+      "brand": "Bewakoof"
+    },
+    "CONV124": {
+      "expected_action": "reattempt",
+      "reason_code": "FUTURE_DELIVERY_REQUESTED",
+      "language": "ta",
+      "brand": "Bewakoof"
+    }
+  }
+}

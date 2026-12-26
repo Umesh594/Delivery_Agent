@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: dellivery-ndr-rescue
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: EVAL_HOOKS_ENABLED
+        value: "true"
+      - key: TMS_SANDBOX_BASE_URL
+        value: https://d2fx6o52qv8n2b.cloudfront.net
+      - key: GEMINI_MODEL
+        value: gemini-helium
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        fromDatabase:
+          name: dellivery-db
+          property: connectionString
+      - key: REMINDER_DELAY_SECONDS
+        value: "14400"
+      - key: REMINDER_SCAN_INTERVAL_SECONDS
+        value: "60"
+      - key: TMS_RATE_LIMIT_PER_MINUTE
+        value: "30"
+
+databases:
+  - name: dellivery-db
+    plan: free

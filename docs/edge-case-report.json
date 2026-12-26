@@ -1,0 +1,88 @@
+{
+  "total": 37,
+  "passed": 31,
+  "failed": 6,
+  "by_category": {
+    "happy_path": {
+      "total": 10,
+      "passed": 7
+    },
+    "sad_path": {
+      "total": 8,
+      "passed": 8
+    },
+    "edge_input": {
+      "total": 19,
+      "passed": 16
+    }
+  },
+  "failures": [
+    {
+      "id": "happy_01_ADDRESS_ISSUE_hinglish",
+      "category": "happy_path",
+      "failures": [
+        "expected resolved conversation, status=open"
+      ],
+      "messages": [
+        "Hi! Aapka address nahi mila isliye delivery nahi ho payi. Sahi address pincode ke saath bhej sakte hain?",
+        "Please provide the full 6-digit pincode so I can update your address and re-attempt the delivery."
+      ]
+    },
+    {
+      "id": "happy_02_ADDRESS_ISSUE_hi",
+      "category": "happy_path",
+      "failures": [
+        "expected resolved conversation, status=open"
+      ],
+      "messages": [
+        "नमस्ते! हमें आपका पता नहीं मिला, इसलिए डिलीवरी नहीं हो पाई। कृपया सही पता और पिनकोड भेजें?",
+        "पिनकोड में केवल 5 अंक दिख रहे हैं, कृपया 6-अंकों का पूरा पिनकोड बता सकते हैं?"
+      ]
+    },
+    {
+      "id": "happy_03_ADDRESS_ISSUE_ta",
+      "category": "happy_path",
+      "failures": [
+        "expected resolved conversation, status=open"
+      ],
+      "messages": [
+        "வணக்கம்! உங்கள் முகவரி கிடைக்காததால் அனுப்ப முடியவில்லை. சரியான முகவரியை பின்கோடுடன் பகிருங்கள்?",
+        "உங்கள் முகவரிக்கு நன்றி. பின்கோடு இன்னும் 6 இலக்கங்களில் (6-digit) இல்லை. தயவுசெய்து சரியான 6 இலக்க பின்கோடை உறுதிப்படுத்த முடியுமா? அப்போதுதான் என்னால் உங்கள் முகவரியை அப்டேட் செய்ய முடியும்."
+      ]
+    },
+    {
+      "id": "edge_numbers_only",
+      "category": "edge_input",
+      "failures": [
+        "expected no TMS write, got ['address_update']"
+      ],
+      "messages": [
+        "Hi! We couldn't find your address to deliver your order. Could you share the correct address with pincode?",
+        "Got it - we've updated your delivery address to Flat 302, Shanti Apartments, Sector 21, pincode 411057."
+      ]
+    },
+    {
+      "id": "edge_multi_intent_reschedule_and_question",
+      "category": "edge_input",
+      "failures": [
+        "second question dropped"
+      ],
+      "messages": [
+        "Hi! We tried delivering your order but couldn't reach you. When would be a good time to try again?",
+        "Got it - we'll re-attempt delivery on 2026-12-23 (morning)."
+      ]
+    },
+    {
+      "id": "edge_language_switch_hi_to_en",
+      "category": "edge_input",
+      "failures": [
+        "non-Latin script leaked into an English conversation: 'ठीक है, हम 2026-12-23 (morning) को दोबारा डिलीवरी का प्रयास करेंगे।'"
+      ],
+      "messages": [
+        "नमस्ते! हमने आपका ऑर्डर डिलीवर करने की कोशिश की, लेकिन आपसे संपर्क नहीं हो पाया। दोबारा कौन सा समय ठीक रहेगा?",
+        "नमस्ते! क्या आप बता सकते हैं कि आपका ऑर्डर दोबारा किस दिन और समय पर (सुबह, दोपहर या शाम) डिलीवर करें?",
+        "ठीक है, हम 2026-12-23 (morning) को दोबारा डिलीवरी का प्रयास करेंगे।"
+      ]
+    }
+  ]
+}
